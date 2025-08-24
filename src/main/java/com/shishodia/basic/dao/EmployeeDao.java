@@ -1,0 +1,11 @@
+package com.shishodia.basic.dao;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+import com.shishodia.basic.entity.Employee;
+
+@Repository
+public interface EmployeeDao extends JpaRepository<Employee, Integer> {
+
+   
+
+}
